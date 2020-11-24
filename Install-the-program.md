@@ -20,3 +20,7 @@ You will not see chrome however you will be able to see the logs.
 ## How do I get a password dictionary ?
 
 I will put a small password dictionary of about 111kb on the download link BUT you can download a big 14.5gb one on se [link](https://crackstation.net/crackstation-wordlist-password-cracking-dictionary.htm) (torrent).
+
+## How do I get my software to only open with the cmd by typing assbreak?
+It's very simple you have to put the direction of assbreak in the environments of variables -> path ;) 
+(example : C:/Users/L14ms1/Desktop) << for the path
