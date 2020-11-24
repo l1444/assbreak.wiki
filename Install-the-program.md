@@ -24,4 +24,4 @@ I will put a small password dictionary of about 111kb on the download link BUT y
 ## How do I get my software to only open with the cmd by typing assbreak?
 It's very simple you have to put the direction of assbreak in the environments of variables -> path ;) 
 
-(example : C:/Users/L14ms1/Desktop) << for the path
+*(example : C:/Users/L14ms1/Desktop) << for the path*
