@@ -26,4 +26,4 @@ It's very simple you have to put the direction of assbreak in the environments o
 
 > (example : C:/Users/L14ms1/Desktop) << for the path
 
-![cmd demo](https://raw.githubusercontent.com/L14ms111/assbreak/main/.github/img/path.gif)
+![cmd demo](https://github.com/L14ms111/img_project/blob/main/path.gif?raw=true)
